@@ -1,7 +1,7 @@
 # Olá, eu sou Cauã Jefferson!
 
 ### Sobre mim
-- Estudante de **Análise e Desenvolvimento de Sistemas na FATEC Ourinhos**.
+- Graduado em **Análise e Desenvolvimento de Sistemas pela FATEC Ourinhos**.
 
 ### Linguagens:
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
